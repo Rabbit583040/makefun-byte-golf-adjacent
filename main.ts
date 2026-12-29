@@ -1,0 +1,1 @@
+import{readdirSync as r,readFileSync as f,writeFileSync as w}from"node:fs";for(const n of r("/input"))if(n.endsWith(".in"))w("/output/"+n.slice(0,-3)+".out",f("/input/"+n,"utf8").split("\n").map(l=>[...l].map((c,i,a)=>a[i^1]??c).join("")).join("\n"));
